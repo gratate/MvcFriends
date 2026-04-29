@@ -10,7 +10,7 @@ namespace MvcFriends.Models
         public string Mobile {get; set;}
         
         [NotMapped]
-        public string Country {get; set;}
+        public string Country {get; set;} //做點更改
         
     }
 }
