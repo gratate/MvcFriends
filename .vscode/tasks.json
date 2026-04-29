@@ -1,0 +1,21 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build",
+      "command": "dotnet",
+      "type": "process",
+      "args": [
+        "build",    //對應到 launch.json  "preLaunchTask": "build",
+        "${workspaceFolder}/MvcFriends.csproj" 
+        //等於打 dotnet build D:\Project\MvcFriends\MvcFriends.csproj
+      ],
+      "problemMatcher": "$msCompile"
+//       讓 VS Code：
+
+// 👉 👉 能抓錯誤（紅字、警告）
+
+// 👉 👉 讓錯誤可以點進去跳到程式碼
+    }
+  ]
+}
