@@ -1,0 +1,12 @@
+@using Microsoft.Extensions.Options
+@inject IOptionsMonitor<DeveloperOptions> developerOptions
+
+@{
+    DeveloperOptions? devOptions = developerOptions.CurrentValue;
+}
+<ul>
+    <li>Name: @devOptions.Name</li>
+    <li>Email: @devOptions.Email</li>
+    <li>Website: @devOptions.Website</li>
+    
+</ul>

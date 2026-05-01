@@ -1,4 +1,19 @@
-﻿@{
+﻿@using Microsoft.Extensions.Configuration
+
+@inject IConfiguration config
+<h1>TEST123</h1>
+<p>DB 連線:@config["ConnectionStrings:DatabaseContext"]</p>
+
+<p>Developer 資訊:
+<ul>
+    <li>Name: @(config.GetValue<string>("Developer:Name"))</li>
+    <li>EMail: @(config.GetValue<string>("Developer:Email", "找不到Email"))</li>
+    <li>WebSite: @(config.GetSection("Developer:Website").Value)</li>
+</ul>
+
+</p>
+
+@{
     ViewData["Title"] = "Home Page";
 }
 
